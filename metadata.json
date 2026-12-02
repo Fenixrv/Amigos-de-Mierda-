@@ -1,0 +1,6 @@
+{
+  "name": "Amigos de Mierda",
+  "description": "Juego de cartas interactivo para fiestas: rondas aleatorias de 20 preguntas, temporizador de 15 segundos, votación al perdedor y coronación del Amigo de Mierda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

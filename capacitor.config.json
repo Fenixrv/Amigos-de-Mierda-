@@ -1,0 +1,9 @@
+{
+  "appId": "com.amigosdemierda.juego",
+  "appName": "Amigos de Mierda",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#0e0e11"
+  }
+}
